@@ -2,7 +2,7 @@
 ![photo_5312206179981267310_x](https://github.com/user-attachments/assets/1142cd41-998f-4239-8ba7-9347ebbeed3d)
 
 
-## my current interests: COD Zombies | FAITH The Unholy Trinity | Classic Slasher Movies | 
+## my current interests: COD Zombies | FAITH The Unholy Trinity | NITW | 
 
 
 ## favourite music bands: twenty one pilots | the smiths | death in june | depeche mode | death | dissection
